@@ -4,6 +4,10 @@
 <meta name="description" content="{{ $description }}" />
 <meta name="author" content="{{ site.Params.author }}" />
 <link rel="canonical" href="{{ .Permalink }}" />
+{{- /* Test copies (staging) set HUGO_PARAMS_NOINDEX=true so search engines skip them. */}}
+{{- if site.Params.noindex }}
+<meta name="robots" content="noindex, nofollow" />
+{{- end }}
 
 <!-- Language versions of this page (also read by the language script below) -->
 {{- range .AllTranslations }}
