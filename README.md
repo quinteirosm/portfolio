@@ -27,8 +27,9 @@ Switches in `[params.protection]` of `hugo.toml`:
 - `hideEmail`: the e-mail address and form endpoint are stored encoded and assembled by `js/site.js`.
 
 These are requests that well-behaved crawlers follow; nothing on a public static site stops one that ignores them.
-GitHub Pages serves this project under `/portfolio/`, and crawlers only read `robots.txt` at the root of the domain,
-so the robots.txt rules take effect only once the site is on its own domain or on `quinteirosm.github.io` itself.
+Crawlers only read `robots.txt` at the root of the domain, and GitHub Pages serves this project under `/portfolio/`:
+the file that counts is the one in [quinteirosm.github.io](https://github.com/quinteirosm/quinteirosm.github.io).
+When the crawler lists here change, update that file too.
 
 ## Local development
 
