@@ -18,6 +18,18 @@ Personal portfolio of Miguel Quinteiros, built with [Hugo](https://gohugo.io/) a
 - On a first visit to `/`, a browser whose preferred languages put French before English is sent to `/fr/`; every other language gets English. An explicit choice in the EN | FR switch is remembered.
 - The colour mode follows the system setting until the visitor uses the toggle, which is remembered.
 
+## Scraping protection
+
+Switches in `[params.protection]` of `hugo.toml`:
+
+- `blockAI`: `robots.txt` rules for AI crawlers, plus `noai` and `tdm-reservation` tags in every page.
+- `blockScrapers`: `robots.txt` rules for SEO and data-mining crawlers (search engines stay allowed).
+- `hideEmail`: the e-mail address and form endpoint are stored encoded and assembled by `js/site.js`.
+
+These are requests that well-behaved crawlers follow; nothing on a public static site stops one that ignores them.
+GitHub Pages serves this project under `/portfolio/`, and crawlers only read `robots.txt` at the root of the domain,
+so the robots.txt rules take effect only once the site is on its own domain or on `quinteirosm.github.io` itself.
+
 ## Local development
 
 Requires Hugo ≥ 0.158 (the CI uses the version set in `.github/workflows/hugo.yaml`).
