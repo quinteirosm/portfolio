@@ -18,6 +18,13 @@ Personal portfolio of Miguel Quinteiros, built with [Hugo](https://gohugo.io/) a
 - On a first visit to `/`, a browser whose preferred languages put French before English is sent to `/fr/`; every other language gets English. An explicit choice in the EN | FR switch is remembered.
 - The colour mode follows the system setting until the visitor uses the toggle, which is remembered.
 
+## Contact form
+
+Set `web3formsKey` in `[params.contactForm]` of `hugo.toml` to send the form through
+[Web3Forms](https://web3forms.com) (free; the key is public by design, the e-mail address never appears in the page).
+Left empty, the form uses the FormSubmit address from `data/*/homepage.yml`.
+After sending, the visitor comes back to the page with `?sent=1` and sees a confirmation.
+
 ## Scraping protection
 
 Switches in `[params.protection]` of `hugo.toml`:
