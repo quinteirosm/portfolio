@@ -1,32 +1,32 @@
-{{ if hugo.Data.homepage.showcase.enable }}
+{{ if (index hugo.Data site.Language.Lang).homepage.showcase.enable }}
 <section class="rad-showcase rad-showcase--index rad-animation-group rad-fade-down">
   <!--
   <div class="rad-showcase__bg">
     <img class="lozad img-responsive"
       src="data:image/gif;base64,R0lGODlhBwACAIAAAP///wAAACH5BAEAAAEALAAAAAAHAAIAAAIDjI9YADs="
-      data-src="{{ hugo.Data.homepage.showcase.image.x | absURL }}"
-      data-srcset="{{ hugo.Data.homepage.showcase.image.x | absURL }} 1x, {{ hugo.Data.homepage.showcase.image._2x | absURL }} 2x"
-      alt="{{ hugo.Data.homepage.showcase.image.alt }}" />
+      data-src="{{ (index hugo.Data site.Language.Lang).homepage.showcase.image.x | absURL }}"
+      data-srcset="{{ (index hugo.Data site.Language.Lang).homepage.showcase.image.x | absURL }} 1x, {{ (index hugo.Data site.Language.Lang).homepage.showcase.image._2x | absURL }} 2x"
+      alt="{{ (index hugo.Data site.Language.Lang).homepage.showcase.image.alt }}" />
   </div>
   -->
   <div class="container">
     <h1 class="display-1">
-      {{ hugo.Data.homepage.showcase.title }}
+      {{ (index hugo.Data site.Language.Lang).homepage.showcase.title }}
       <br />
-      <span>{{ hugo.Data.homepage.showcase.subtitle }}</span>
+      <span>{{ (index hugo.Data site.Language.Lang).homepage.showcase.subtitle }}</span>
     </h1>
     <p class="lead">
-      {{ hugo.Data.homepage.showcase.description | safeHTML }}
+      {{ (index hugo.Data site.Language.Lang).homepage.showcase.description | safeHTML }}
     </p>
-    <a href="{{ hugo.Data.homepage.showcase.button.URL | absURL }}" class="btn btn-primary">
-      <i class="{{ hugo.Data.homepage.showcase.button.icon }}"></i>
-      {{ hugo.Data.homepage.showcase.button.btnText }}
+    <a href="{{ (index hugo.Data site.Language.Lang).homepage.showcase.button.URL | absURL }}" class="btn btn-primary">
+      <i class="{{ (index hugo.Data site.Language.Lang).homepage.showcase.button.icon }}"></i>
+      {{ (index hugo.Data site.Language.Lang).homepage.showcase.button.btnText }}
     </a>
   </div>
   <!-- 
   <div class="row platform-links">
     <div class="col-12">
-      {{ range hugo.Data.homepage.showcase.socialLinks }}
+      {{ range (index hugo.Data site.Language.Lang).homepage.showcase.socialLinks }}
       <a href="{{ .URL | absURL }}" target="_blank"><i class="icon-{{ .icon }}-line"></i></a>
       {{ end }}
     </div>
@@ -35,8 +35,8 @@
   <div class="rad-showcase__bg rad-showcase__bg--mobile">
     <img class="lozad img-responsive"
       src="data:image/gif;base64,R0lGODlhBwACAIAAAP///wAAACH5BAEAAAEALAAAAAAHAAIAAAIDjI9YADs="
-      data-src="{{ hugo.Data.homepage.showcase.imageMobile.x | absURL }}"
-      alt="{{ hugo.Data.homepage.showcase.imageMobile.alt }}" />
+      data-src="{{ (index hugo.Data site.Language.Lang).homepage.showcase.imageMobile.x | absURL }}"
+      alt="{{ (index hugo.Data site.Language.Lang).homepage.showcase.imageMobile.alt }}" />
   </div> -->
 
 </section>

@@ -1,4 +1,4 @@
-{{- with hugo.Data.homepage.client_and_work -}}
+{{- with (index hugo.Data site.Language.Lang).homepage.client_and_work -}}
 {{- if .enable -}}
 <section id="portfolio" class="section section--border-bottom">
   <div class="container">

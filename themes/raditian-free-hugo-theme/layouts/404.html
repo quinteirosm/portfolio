@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>404 | {{ hugo.Data.homepage.head.title }}</title>
+    <title>404 | {{ (index hugo.Data site.Language.Lang).homepage.head.title }}</title>
     <style>
       /* Fade In animation triggering after font load or 3s timeout */
       .rad-fade-in {
@@ -211,7 +211,7 @@
         <p>
           Sorry, but the page you were looking for could not be found.
         </p>
-        <a href="{{ "" | absURL }}" class="btn btn-primary">Back to homepage</a>
+        <a href="{{ "" | absURL }}" class="btn btn-primary">{{ i18n "backHome" }}</a>
       </div>
     </section>
 

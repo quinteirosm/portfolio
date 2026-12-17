@@ -1,83 +1,80 @@
 baseURL = "https://quinteirosm.github.io/portfolio/"
-locale = "en"
 theme = "raditian-free-hugo-theme"
 
 # One-page site: no blog, so no tag/category pages or RSS feeds
 disableKinds = ["taxonomy", "term", "RSS"]
 
-# Plugins
-[params.plugins]
+# Languages: English at the root, French under /fr/.
+# Page content lives in data/<lang>/homepage.yml, interface strings in i18n/<lang>.yaml.
+# Visitors arriving on the root are sent to their browser's language (see layouts/partials/head_custom.html).
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
 
-  # CSS Plugins
-  [[params.plugins.css]]
-  URL = "css/main.css"
-  [[params.plugins.css]]
-  URL = "css/rad-icons.css"
-  [[params.plugins.css]]
-  URL = "css/custom.css"
+[languages]
 
-  # JS Plugins
-  [[params.plugins.js]]
-  URL = "js/rad-animations.js"
-  [[params.plugins.js]]
-  URL = "js/sticky-header.js"
-  [[params.plugins.js]]
-  URL = "js/library/fontfaceobserver.js"
+  [languages.en]
+  weight = 1
+  locale = "en"
+  label = "EN"
 
+    [languages.en.params]
+    jobTitle = "Media Engineer — Consulting & Development"
+    description = "Portfolio of Miguel Quinteiros, Media Engineer (HEIG-VD) working across development, requirements analysis and project management, based in Switzerland."
+    copyright = "© Miguel Quinteiros. All rights reserved."
+    switchLabel = "Show this page in English"
 
-# navigation
-[menu]
+    [[languages.en.menus.header]]
+    name = "About"
+    url = "#about"
+    weight = 1
+    [[languages.en.menus.header]]
+    name = "Education"
+    url = "#education"
+    weight = 2
+    [[languages.en.menus.header]]
+    name = "Experience"
+    url = "#experience"
+    weight = 3
+    [[languages.en.menus.header]]
+    name = "Portfolio"
+    url = "#portfolio"
+    weight = 4
+    [[languages.en.menus.header]]
+    name = "Contact"
+    url = "#contact"
+    weight = 5
 
-  [[menu.header]]
-  name = "About"
-  URL = "#about"
+  [languages.fr]
   weight = 2
+  locale = "fr-CH"
+  label = "FR"
 
-  [[menu.header]]
-  name = "Education"
-  URL = "#education"
-  weight = 2.5
+    [languages.fr.params]
+    jobTitle = "Ingénieur des médias — Conseil & développement"
+    description = "Portfolio de Miguel Quinteiros, ingénieur des médias (HEIG-VD) à l'aise entre le développement, l'analyse des besoins et la gestion de projet, basé en Suisse."
+    copyright = "© Miguel Quinteiros. Tous droits réservés."
+    switchLabel = "Afficher cette page en français"
 
-  [[menu.header]]
-  name = "Experience"
-  URL = "#experience"
-  weight = 2.7
-
-  [[menu.header]]
-  name = "Portfolio"
-  URL = "#portfolio"
-  weight = 3
-
-  [[menu.header]]
-  name = "Contact"
-  URL = "#contact"
-  weight = 4
-
-
-  [[menu.footer]]
-  name = "About"
-  URL = "#about"
-  weight = 2
-
-  [[menu.footer]]
-  name = "Education"
-  URL = "#education"
-  weight = 2.5
-
-  [[menu.footer]]
-  name = "Experience"
-  URL = "#experience"
-  weight = 2.7
-
-  [[menu.footer]]
-  name = "Portfolio"
-  URL = "#portfolio"
-  weight = 3
-
-  [[menu.footer]]
-  name = "Contact"
-  URL = "#contact"
-  weight = 4
+    [[languages.fr.menus.header]]
+    name = "À propos"
+    url = "#about"
+    weight = 1
+    [[languages.fr.menus.header]]
+    name = "Formation"
+    url = "#education"
+    weight = 2
+    [[languages.fr.menus.header]]
+    name = "Expérience"
+    url = "#experience"
+    weight = 3
+    [[languages.fr.menus.header]]
+    name = "Portfolio"
+    url = "#portfolio"
+    weight = 4
+    [[languages.fr.menus.header]]
+    name = "Contact"
+    url = "#contact"
+    weight = 5
 
 
 [params]
@@ -89,12 +86,18 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
   # SEO / link previews (LinkedIn, etc.)
   author = "Miguel Quinteiros"
-  jobTitle = "Full-Stack Web Developer"
-  description = "Portfolio of Miguel Quinteiros, full-stack web developer with a Bachelor in Media Engineering (HEIG-VD), based in Switzerland."
 
   [params.logo]
     text1 = "Miguel Quinteiros"
-    text2 = " . "
 
-  [params.footer]
-      copyright = "© Miguel Quinteiros. All rights reserved."
+  # Plugins
+  [params.plugins]
+
+    [[params.plugins.css]]
+    URL = "css/main.css"
+    [[params.plugins.css]]
+    URL = "css/rad-icons.css"
+    [[params.plugins.css]]
+    URL = "css/custom.css"
+    [[params.plugins.css]]
+    URL = "css/site.css"
