@@ -1,13 +1,13 @@
-{{ if .Site.Data.homepage.experience.enable }}
+{{ if hugo.Data.homepage.experience.enable }}
 <section id="experience" class="section section--border-bottom rad-animation-group">
     <div class="container">
         <div class="row flex-column flex-md-row justify-content-around rad-fade-down">
             <div class="col-12 col-sm-6">
-                <h2>{{ .Site.Data.homepage.experience.title }}</h2>
+                <h2>{{ hugo.Data.homepage.experience.title }}</h2>
                 <p class="lead">
-                    {{ .Site.Data.homepage.experience.description }}
+                    {{ hugo.Data.homepage.experience.description }}
                 </p>
-                {{ range .Site.Data.homepage.experience.buttons }}
+                {{ range hugo.Data.homepage.experience.buttons }}
                 <a href="{{ .URL | absURL }}" class="btn btn-primary"
                             target="_blank">
                             <i class="{{ .icon }}"></i>
@@ -18,7 +18,7 @@
             </div>
 
             <div class="col-12 col-sm-6 mt-5 mt-sm-0">
-                {{ range .Site.Data.homepage.experience.items }}
+                {{ range hugo.Data.homepage.experience.items }}
                 <div class="experience">
                     <div class="experience__date">{{ .duration }}</div>
                     <div class="experience__title">{{ .title }}</div>

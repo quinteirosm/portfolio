@@ -1,6 +1,9 @@
-baseURL = "https://raditian-hugo.radity.com/"
-languageCode = "fr-ch"
+baseURL = "https://quinteirosm.github.io/portfolio/"
+locale = "en"
 theme = "raditian-free-hugo-theme"
+
+# One-page site: no blog, so no tag/category pages or RSS feeds
+disableKinds = ["taxonomy", "term", "RSS"]
 
 # Plugins
 [params.plugins]
@@ -81,7 +84,13 @@ theme = "raditian-free-hugo-theme"
 
   sections = ["showcase", "about", "education", "experience", "client-and-work", "testimonial", "contact", "newsletter"]
 
-  googleTagManagerID = "GTM-000000" # Google Analytics works with Google Tag Manager
+  # Google Tag Manager container ID (e.g. "GTM-ABC1234"). Leave empty to load no tracking.
+  googleTagManagerID = ""
+
+  # SEO / link previews (LinkedIn, etc.)
+  author = "Miguel Quinteiros"
+  jobTitle = "Full-Stack Web Developer"
+  description = "Portfolio of Miguel Quinteiros, full-stack web developer with a Bachelor in Media Engineering (HEIG-VD), based in Switzerland."
 
   [params.logo]
     text1 = "Miguel Quinteiros"

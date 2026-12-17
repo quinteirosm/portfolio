@@ -33,7 +33,7 @@ about:
   - icon: "icon-linkedin-fill"
     btnText: "Linkedin"
     URL: "https://www.linkedin.com/in/miguelquinteiros/"
-  - icon: "icon-github-fill"
+  - icon: "icon-github-line"
     btnText: "Github"
     URL: "https://github.com/quinteirosm"
  image:
@@ -97,7 +97,6 @@ client_and_work:
     image:
       x: "img/works/globalid.jpg"
       _2x: "img/works/globalid.jpg"
-    is_even: true
 
   - title: "AppY — A Storytelling Discovery App for the City of Yverdon-les-Bains"
     description: "
@@ -110,13 +109,12 @@ client_and_work:
      - icon: "icon-arrow-right"
        btnText: "Explore the interactive prototype on Figma"
        URL: "https://www.figma.com/proto/qblxbMsMlyzrVqwnKD7F4c/Branding-High-fidelity?node-id=318-783&starting-point-node-id=318%3A783&t=4frvPBcbu2EHb1F1-1"
-     - icon: "icon-file-text"
+     - icon: "icon-arrow-right"
        btnText: "Read the report (FR)"
        URL: "documents/AppYRapport.pdf"
     image:
       x: "img/works/appy.png"
-      _2x: "img/works/appy.png"
-    is_even: true
+      _2x: "img/works/appy@2x.png"
 
   - title: "DogWalk API & App"
     description: "
@@ -127,16 +125,15 @@ client_and_work:
      - icon: "icon-arrow-right"
        btnText: "API's documentation"
        URL: "https://dogwalkapi.onrender.com/api-docs/"
-     - icon: "icon-arrow-right"
+     - icon: "icon-github-line"
        btnText: "API's repository"
        URL: "https://github.com/Tupidix/DogWalkAPI"
-     - icon: "icon-arrow-right"
+     - icon: "icon-github-line"
        btnText: "App's repository"
        URL: "https://github.com/Tupidix/DogWalkAPP"
     image:
       x: "img/works/DogWalk.png"
-      _2x: "img/works/DogWalk.png"
-    is_even: true
+      _2x: "img/works/DogWalk@2x.png"
 
   - title: "LabVeilTec - SSG Website"
     description: "
@@ -149,8 +146,7 @@ client_and_work:
        URL: "https://quinteirosm.github.io/LabVeilTec/"
     image:
       x: "img/works/LabVeilTec.png"
-      _2x: "img/works/LabVeilTec.png"
-    is_even: true
+      _2x: "img/works/LabVeilTec@2x.png"
 
   - title: "Couleur3 - WebApp"
     description: "
@@ -158,7 +154,7 @@ client_and_work:
     The goal was to increase interactivity and to make it more user friendly. We won the third prize for the best project.<br><br> 
     During this project, I was in charge of project management and fullstack development.<br>"
     buttons:
-     - icon: "icon-arrow-right"
+     - icon: "icon-github-line"
        btnText: "Github repository"
        URL: "https://github.com/loicfontaine/FlopV2"
      - icon: "icon-arrow-right"
@@ -167,7 +163,6 @@ client_and_work:
     image:
      x: "img/works/Couleur3.png"
      _2x: "img/works/Couleur3.png"
-    is_even: true
   
   - title: "SleepCompare - Datavisualisation website"
     description: "
@@ -175,7 +170,7 @@ client_and_work:
     It was made for a school project during our second year for the D3.js course.<br><br> 
     During this project, I was in charge of data treatment and helped on the front-end.<br>"
     buttons:
-     - icon: "icon-arrow-right"
+     - icon: "icon-github-line"
        btnText: "Github repository"
        URL: "https://github.com/quinteirosm/visualdon-projet-sommeil"
      - icon: "icon-arrow-right"
@@ -183,8 +178,7 @@ client_and_work:
        URL: "https://sleepcompare.netlify.app/"
     image:
       x: "img/works/SleepCompare.png"
-      _2x: "img/works/SleepCompare.png"
-    is_even: true
+      _2x: "img/works/SleepCompare@2x.png"
 
   - title: "Burgers Lovers - E-Commerce"
     description: "
@@ -198,7 +192,6 @@ client_and_work:
     image:
      x: "img/works/BurgersLovers.svg"
      _2x: "img/works/BurgersLovers.svg"
-    is_even: true
 
 # testimonial
 testimonial:

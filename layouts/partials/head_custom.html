@@ -1,0 +1,32 @@
+{{- $title := hugo.Data.homepage.head.title -}}
+{{- $description := site.Params.description -}}
+{{- $image := site.Params.ogImage | default "img/who-am-i/my-picture@2x.png" | absURL -}}
+<meta name="description" content="{{ $description }}" />
+<meta name="author" content="{{ site.Params.author }}" />
+<link rel="canonical" href="{{ .Permalink }}" />
+
+<!-- Open Graph (LinkedIn, Slack, WhatsApp…) -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="{{ $title }}" />
+<meta property="og:description" content="{{ $description }}" />
+<meta property="og:url" content="{{ .Permalink }}" />
+<meta property="og:image" content="{{ $image }}" />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="{{ $title }}" />
+<meta name="twitter:description" content="{{ $description }}" />
+<meta name="twitter:image" content="{{ $image }}" />
+
+<!-- Structured data: lets search engines identify the page owner -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ site.Params.author }},
+  "url": {{ "" | absURL }},
+  "image": {{ $image }},
+  "jobTitle": {{ site.Params.jobTitle }},
+  "sameAs": [{{ range $i, $b := hugo.Data.homepage.about.buttons }}{{ if $i }}, {{ end }}{{ $b.URL }}{{ end }}]
+}
+</script>
