@@ -7,6 +7,7 @@ Personal portfolio of Miguel Quinteiros, built with [Hugo](https://gohugo.io/) a
 | Path | Content |
 | --- | --- |
 | `data/en/homepage.yml`, `data/fr/homepage.yml` | All page content, one file per language (texts, education, experience, projects, contact) |
+| `assets/icons/` | SVG icons for project buttons ([Remix Icon](https://remixicon.com), Apache-2.0). In `homepage.yml`, write `icon: "ri:<file name>"`, e.g. `ri:file-text-line` |
 | `i18n/` | Interface strings (theme toggle, language menu, 404 page) |
 | `hugo.toml` | Site config: languages (EN at `/`, FR at `/fr/`), menus, SEO description, analytics |
 | `static/` | Own files served as-is: `img/`, `documents/` (CVs, reports), `css/site.css` (header switches, dark mode, image reveal), `js/site.js` |
