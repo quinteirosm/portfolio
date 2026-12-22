@@ -10,7 +10,8 @@ Personal portfolio of Miguel Quinteiros, built with [Hugo](https://gohugo.io/) a
 | `assets/icons/` | SVG icons for project buttons ([Remix Icon](https://remixicon.com), Apache-2.0). In `homepage.yml`, write `icon: "ri:<file name>"`, e.g. `ri:file-text-line` |
 | `i18n/` | Interface strings (theme toggle, language menu, 404 page) |
 | `hugo.toml` | Site config: languages (EN at `/`, FR at `/fr/`), menus, SEO description, analytics |
-| `static/` | Own files served as-is: `img/`, `documents/` (CVs, reports), `css/site.css` (header switches, dark mode, image reveal), `js/site.js` |
+| `static/` | Own files served as-is: `img/`, `documents/` (CVs, reports), `css/site.css` (colours, header switches, layout), `js/site.js` |
+| `tools/` | `brand-images.mjs` remakes the favicons, touch icon and share image from the palette; `check-colors.mjs` checks the colours (see Colours) |
 | `layouts/partials/` | Overrides of the theme's partials (header, footer, portfolio section, SEO tags, language and colour-mode detection) |
 | `themes/raditian-free-hugo-theme/` | Vendored copy of the Raditian theme, adapted for recent Hugo |
 
@@ -18,6 +19,33 @@ Personal portfolio of Miguel Quinteiros, built with [Hugo](https://gohugo.io/) a
 
 - On a first visit to `/`, a browser whose preferred languages put French before English is sent to `/fr/`; every other language gets English. An explicit choice in the EN | FR switch is remembered.
 - The colour mode follows the system setting until the visitor uses the toggle, which is remembered.
+
+## Colours
+
+All colours live at the top of `static/css/site.css` (section 2), on two levels:
+
+- **Palette** (`--palette-*`): the raw colours, the only colour values written in the file.
+- **Roles** (`--color-*`, plus `--shadow-*` and `--filter-*`): what each colour is for (page, title, text, muted text,
+  emphasis, accent, buttons, lines, footer…), with a light-mode and a dark-mode value. Roles only point to the palette;
+  transparent shades are mixed from it with `color-mix()`. Every rule in the file uses a role.
+
+To change the site's colours, edit the palette, then:
+
+```bash
+node tools/brand-images.mjs
+```
+
+This remakes `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` and `img/og-image.png` with the new coral and warm black
+(copy `favicon.ico` to the [quinteirosm.github.io](https://github.com/quinteirosm/quinteirosm.github.io) repository too).
+Then check that every colour on the site still comes from the palette, in both modes and every state:
+
+```bash
+hugo server
+node tools/check-colors.mjs
+```
+
+Both scripts need Node 18+ and Playwright with Chromium (`npm i -D playwright && npx playwright install chromium`).
+The style guide uses the same names as the roles.
 
 ## Contact form
 
